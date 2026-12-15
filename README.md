@@ -1,10 +1,10 @@
 # Arquitectura de Computadoras
 
-[![Language: C/C++](https://img.shields.io/badge/Language-C%20%2F%20C%2B%2B%20%2F%20ASM-00599C.svg?logo=c&logoColor=white)](https://github.com/Duranzzz/Arquitectura-Computadoras)
-[![Quantum: Qiskit](https://img.shields.io/badge/Quantum-Qiskit%202.6-6929C4.svg?logo=python&logoColor=white)](https://github.com/Duranzzz/Arquitectura-Computadoras)
-[![Environment: Linux & Windows](https://img.shields.io/badge/Platform-Ubuntu%20Linux%20%7C%20MSYS2-E95420.svg?logo=ubuntu&logoColor=white)](https://github.com/Duranzzz/Arquitectura-Computadoras)
-[![Kanban: Project 5](https://img.shields.io/badge/Kanban-GitHub%20Projects%20%235-brightgreen.svg?logo=github&logoColor=white)](https://github.com/users/Duranzzz/projects/5)
-[![Status: Active](https://img.shields.io/badge/Semester-2--2026-blue.svg)](https://github.com/Duranzzz/Arquitectura-Computadoras)
+[![Language: C/C++](https://img.shields.io/badge/Language-C%20%2F%20C%2B%2B%20%2F%20ASM-00599C.svg?logo=c&logoColor=white)](https://github.com/Duranishhh/Arquitectura-Computadoras)
+[![Quantum: Qiskit](https://img.shields.io/badge/Quantum-Qiskit%202.6-6929C4.svg?logo=python&logoColor=white)](https://github.com/Duranishhh/Arquitectura-Computadoras)
+[![Environment: Linux & Windows](https://img.shields.io/badge/Platform-Ubuntu%20Linux%20%7C%20MSYS2-E95420.svg?logo=ubuntu&logoColor=white)](https://github.com/Duranishhh/Arquitectura-Computadoras)
+[![Kanban: Project 5](https://img.shields.io/badge/Kanban-GitHub%20Projects%20%235-brightgreen.svg?logo=github&logoColor=white)](https://github.com/users/Duranishhh/projects/5)
+[![Status: Active](https://img.shields.io/badge/Semester-2--2026-blue.svg)](https://github.com/Duranishhh/Arquitectura-Computadoras)
 
 Repositorio académico oficial de la materia **SIS-131: Arquitectura de Computadoras** en la **Universidad Católica Boliviana "San Pablo"**. 
 
@@ -35,9 +35,9 @@ Este espacio centraliza el código fuente, bancos de prueba, simuladores de hard
 | **Semestre** | 4to Semestre — Semestre Académico 2-2026 |
 | **Docente** | Ing. Paulo César Loayza Carrasco |
 | **Estudiante** | Leonardo Durán Cuenca |
-| **Usuario GitHub** | [`@Duranzzz`](https://github.com/Duranzzz) |
-| **Repositorio** | [Duranzzz/Arquitectura-Computadoras](https://github.com/Duranzzz/Arquitectura-Computadoras) |
-| **Tablero Kanban** | [Proyecto #5 — Arquitectura de Computadoras](https://github.com/users/Duranzzz/projects/5) |
+| **Usuario GitHub** | [`@Duranishhh`](https://github.com/Duranishhh) |
+| **Repositorio** | [Duranishhh/Arquitectura-Computadoras](https://github.com/Duranishhh/Arquitectura-Computadoras) |
+| **Tablero Kanban** | [Proyecto #5 — Arquitectura de Computadoras](https://github.com/users/Duranishhh/projects/5) |
 
 ---
 
@@ -118,7 +118,7 @@ El repositorio se encuentra estructurado en carpetas independientes para cada m�
 
 El seguimiento pedagógico y técnico de todas las actividades se gestiona a través del tablero oficial de **GitHub Projects (Proyecto #5)**:
 
-👉 **[Acceder al Tablero Kanban del Proyecto](https://github.com/users/Duranzzz/projects/5)**
+👉 **[Acceder al Tablero Kanban del Proyecto](https://github.com/users/Duranishhh/projects/5)**
 
 ### Ciclo de Estados de las Tarjetas:
 * **Backlog:** Tareas y requerimientos propuestos pendientes de inicio.
@@ -151,16 +151,16 @@ Leonardo Durán Cuenca
 YYYY-MM-DD
 
 ## Link
-https://github.com/Duranzzz/Arquitectura-Computadoras/tree/main/[nombre carpeta]
+https://github.com/Duranishhh/Arquitectura-Computadoras/tree/main/[nombre carpeta]
 
 ## Attachments
 <p align="center">
-  <img src="https://github.com/Duranzzz/Arquitectura-Computadoras/raw/main/[nombre carpeta]/imgs/[imagen].png" alt="Diagrama" width="850">
+  <img src="https://github.com/Duranishhh/Arquitectura-Computadoras/raw/main/[nombre carpeta]/imgs/[imagen].png" alt="Diagrama" width="850">
 </p>
 
 ## Program Output
 <p align="center">
-  <img src="https://github.com/Duranzzz/Arquitectura-Computadoras/raw/main/[nombre carpeta]/imgs/[captura].png" alt="Terminal" width="850">
+  <img src="https://github.com/Duranishhh/Arquitectura-Computadoras/raw/main/[nombre carpeta]/imgs/[captura].png" alt="Terminal" width="850">
 </p>
 ```
 
@@ -168,13 +168,13 @@ https://github.com/Duranzzz/Arquitectura-Computadoras/tree/main/[nombre carpeta]
 1. **Idioma Estricto:** Todo el contenido de issues y tarjetas en GitHub se redacta en **inglés**.
 2. **Formato Obligatorio del Campo `Link`:** Siempre apunta directamente a la carpeta de la práctica en la rama `main`:
    ```text
-   https://github.com/Duranzzz/Arquitectura-Computadoras/tree/main/[nombre carpeta]
+   https://github.com/Duranishhh/Arquitectura-Computadoras/tree/main/[nombre carpeta]
    ```
 3. **Enlaces de Imágenes (`/raw/main/`):** Todas las imágenes incrustadas en GitHub Issues emplean exclusivamente la URL directa `/raw/main/` (**nunca `/blob/main/`**), asegurando la renderización inmediata sin páginas HTML intermedias.
 4. **Metadatos Fijos:**
    * **Assigned by:** `Paulo César Loayza Carrasco`
    * **Responsible:** `Leonardo Durán Cuenca`
-   * **Assignee:** `Duranzzz`
+   * **Assignee:** `Duranishhh`
    * **Priority:** `P1`
    * **Status:** `Done`
 

@@ -6,7 +6,7 @@
 * **Docente:** Ing. Paulo César Loayza Carrasco  
 * **Estudiante:** Leonardo Durán Cuenca  
 * **Semestre:** 2-2026  
-* **Repositorio:** [Arquitectura-Computadoras](https://github.com/Duranzzz/Arquitectura-Computadoras)
+* **Repositorio:** [Arquitectura-Computadoras](https://github.com/Duranishhh/Arquitectura-Computadoras)
 
 ---
 
