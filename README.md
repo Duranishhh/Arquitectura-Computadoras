@@ -1,148 +1,143 @@
 # Arquitectura de Computadoras
 
-[![Language: C/C++](https://img.shields.io/badge/Language-C%20%2F%20C%2B%2B%20%2F%20ASM-00599C.svg?logo=c&logoColor=white)](https://github.com/Duranishhh/Arquitectura-Computadoras)
-[![Quantum: Qiskit](https://img.shields.io/badge/Quantum-Qiskit%202.6-6929C4.svg?logo=python&logoColor=white)](https://github.com/Duranishhh/Arquitectura-Computadoras)
-[![Environment: Linux & Windows](https://img.shields.io/badge/Platform-Ubuntu%20Linux%20%7C%20MSYS2-E95420.svg?logo=ubuntu&logoColor=white)](https://github.com/Duranishhh/Arquitectura-Computadoras)
-[![Kanban: Project 5](https://img.shields.io/badge/Kanban-GitHub%20Projects%20%235-brightgreen.svg?logo=github&logoColor=white)](https://github.com/users/Duranishhh/projects/5)
-[![Status: Active](https://img.shields.io/badge/Semester-2--2026-blue.svg)](https://github.com/Duranishhh/Arquitectura-Computadoras)
+[![Lenguajes: C, C++ y ASM](https://img.shields.io/badge/Lenguajes-C%20%2F%20C%2B%2B%20%2F%20ASM-00599C.svg?logo=c&logoColor=white)](#3-índice-de-prácticas-y-laboratorios)
+[![Cuántica: Qiskit 2.6](https://img.shields.io/badge/Cu%C3%A1ntica-Qiskit%202.6-6929C4.svg?logo=python&logoColor=white)](LaboratorioProgramacionCuantica/)
+[![Plataforma: Ubuntu y MSYS2](https://img.shields.io/badge/Plataforma-Ubuntu%20Linux%20%7C%20MSYS2-E95420.svg?logo=ubuntu&logoColor=white)](#6-compilación-y-ejecución)
+[![Kanban: 28 de 28 tareas](https://img.shields.io/badge/Kanban-28%2F28%20tareas-brightgreen.svg?logo=github&logoColor=white)](https://github.com/users/Duranishhh/projects/5)
+[![Semestre 2-2026: concluido](https://img.shields.io/badge/Semestre%202--2026-concluido-blue.svg)](#1-información-académica)
 
-Repositorio académico oficial de la materia **SIS-131: Arquitectura de Computadoras** en la **Universidad Católica Boliviana "San Pablo"**. 
+Repositorio académico de la materia **SIS-131: Arquitectura de Computadoras** en la **Universidad Católica Boliviana "San Pablo"**, Sede Santa Cruz.
 
-Este espacio centraliza el código fuente, bancos de prueba, simuladores de hardware, reportes técnicos, diagnósticos de bajo nivel y documentación metodológica desarrollados a lo largo del semestre. La gestión del ciclo de vida del proyecto y el avance de las actividades se coordina mediante un **tablero Kanban interactivo en GitHub Projects**.
+Reúne el código fuente, los informes técnicos, las capturas de evidencia y las guías de las prácticas y laboratorios del semestre 2-2026: desde aritmética binaria y banderas del procesador en ensamblador hasta jerarquía de memoria, comunicación entre procesos, entrada/salida y computación cuántica.
+
+> **Estado:** la materia concluyó y el repositorio queda como registro del trabajo realizado. Las 28 tareas del [tablero Kanban](https://github.com/users/Duranishhh/projects/5) están en **Done**.
 
 ---
 
 ## Tabla de Contenidos
 
 1. [Información Académica](#1-información-académica)
-2. [Descripción y Enfoque de la Materia](#2-descripción-y-enfoque-de-la-materia)
-3. [Índice General de Prácticas y Laboratorios](#3-índice-general-de-prácticas-y-laboratorios)
-4. [Módulos Recientes Destacados](#4-módulos-recientes-destacados)
-5. [Organización del Trabajo — Tablero Kanban](#5-organización-del-trabajo--tablero-kanban)
-6. [Convenciones Oficiales y Formato de Tareas](#6-convenciones-oficiales-y-formato-de-tareas)
-7. [Instrucciones de Compilación y Ejecución Global](#7-instrucciones-de-compilación-y-ejecución-global)
+2. [Temas Desarrollados](#2-temas-desarrollados)
+3. [Índice de Prácticas y Laboratorios](#3-índice-de-prácticas-y-laboratorios)
+4. [Resultados Destacados](#4-resultados-destacados)
+5. [Organización del Trabajo: Tablero Kanban](#5-organización-del-trabajo-tablero-kanban)
+6. [Compilación y Ejecución](#6-compilación-y-ejecución)
 
 ---
 
 ## 1. Información Académica
 
-| Campo | Detalle Institucional |
+| Campo | Detalle |
 | :--- | :--- |
-| **Universidad** | Universidad Católica Boliviana "San Pablo" |
-| **Facultad** | Facultad de Ingeniería |
-| **Departamento** | Departamento de Ingeniería de Sistemas / Inteligencia Artificial |
+| **Universidad** | Universidad Católica Boliviana "San Pablo", Sede Santa Cruz |
+| **Departamento** | CIR · Ciencias Informáticas y Robótica UCB |
+| **Carrera** | Ingeniería en Inteligencia Artificial |
 | **Materia** | SIS-131: Arquitectura de Computadoras |
-| **Semestre** | 4to Semestre — Semestre Académico 2-2026 |
+| **Semestre** | 4to semestre, gestión 2-2026 |
 | **Docente** | Ing. Paulo César Loayza Carrasco |
-| **Estudiante** | Leonardo Durán Cuenca |
-| **Usuario GitHub** | [`@Duranishhh`](https://github.com/Duranishhh) |
-| **Repositorio** | [Duranishhh/Arquitectura-Computadoras](https://github.com/Duranishhh/Arquitectura-Computadoras) |
-| **Tablero Kanban** | [Proyecto #5 — Arquitectura de Computadoras](https://github.com/users/Duranishhh/projects/5) |
+| **Estudiante** | Leonardo Durán Cuenca ([`@Duranishhh`](https://github.com/Duranishhh)) |
+| **Tablero Kanban** | [Proyecto #5: Arquitectura de Computadoras](https://github.com/users/Duranishhh/projects/5) |
 
 ---
 
-## 2. Descripción y Enfoque de la Materia
+## 2. Temas Desarrollados
 
-**Arquitectura de Computadoras** proporciona una comprensión rigurosa y matemática del funcionamiento físico y lógico del computador, abarcando desde la capa de compuertas y transistores hasta la interacción entre el microprocesador, la memoria principal y el subsistema de Entrada/Salida (E/S).
-
-### Núcleos Temáticos Desarrollados:
-* **Modelo Von Neumann y Datapath:** Estructura de la CPU, registros generales (`AX, CX, R1..R3`), registro de instrucción (`IR`), contador de programa (`PC`), ALU y reloj bifásico de micro-pasos temporales ($T_0$ a $T_6$).
-* **Frontera de Silicio y Aduanas de Memoria:** Aislamiento de buses internos y externos mediante los registros **MAR** (*Memory Address Register*) y **MDR** (*Memory Data Register*).
-* **Disciplina de Buses y Exclusión Mutua:** Arbitraje de bus compartido (Bus de Direcciones, Bus de Datos y Bus de Control) y validación de la Regla de Oro contra colisiones lógicas:
-  $$\text{MEM\_READ} + \text{MEM\_WRITE} + \text{IO\_READ} + \text{IO\_WRITE} \le 1$$
-* **Espacio de E/S Aislada (*Isolated I/O*):** Controladores periféricos por puertos (`0x60/0x64`, `0x01/0x02`), instrucciones `IN`/`OUT` y protocolos de handshake automático en hardware.
-* **Búferes Circulares en Memoria RAM:** Implementación de colas elásticas FIFO en memoria física (como el área BDA en `0x0040:0x001A` o búferes dedicados), punteros `HEAD` y `TAIL`, y detección preventiva de *Buffer Overflow*.
-* **Controladores de Video y VRAM:** Mapeo de memoria de pantalla en modo texto (VGA `0xB8000` y matrices didácticas con Latch CRT), renderizado de celdas empaquetadas `[ASCII, Color]`, desplazamiento vertical (*Scroll Up*) y acceso directo por framebuffer (`/dev/fb0`, `/dev/vcsa`, `/dev/mem`).
-* **Jerarquía y Optimización de Memoria:** Cuantificación de latencia en niveles de caché L1/L2/L3, penalización de fallos de caché (*cache misses*), algoritmos de convolución 2D optimizados y análisis de intercambio a disco (*Swap space*).
-* **Buses de Comunicación e IPC de Alto Rendimiento:** Comparación entre conductos conmutados por el kernel (*Named Pipes* con millones de syscalls) y memoria compartida POSIX (*Shared Memory* Zero-Copy con semáforos y procesamiento por lotes).
-* **Paralelismo y Afinidad de CPU:** Control de afinidad de núcleos (*CPU Affinity*), anclaje de hilos (*Thread Pinning*) y pruebas de estrés bajo contención multi-core.
-* **Computación Cuántica y Qiskit:** Fundamentos de mecánica cuántica (superposición, entrelazamiento, Esfera de Bloch), arquitectura criogénica de QPU superconductoras (cúbits Transmon a 15 mK), y programación de circuitos cuánticos: Estado de Bell, Algoritmo de Deutsch, Phase Kickback y Teletransportación Cuántica.
+* **Representación de datos y aritmética binaria:** conversión de bases, complemento a dos, desbordamiento e IEEE 754.
+* **Ensamblador x86 en línea:** operandos y registros, bucles, direccionamiento base + índice escalado y lectura de las banderas **ZF**, **CF** y **OF**.
+* **Diagnóstico de hardware en Linux:** procesador, cachés, buses, almacenamiento y memoria con las herramientas del sistema.
+* **Modelo Von Neumann y buses:** registros MAR y MDR como frontera entre la CPU y los buses de direcciones, datos y control. En cada ciclo se activa como máximo una señal externa: `MEM_READ + MEM_WRITE + IO_READ + IO_WRITE ≤ 1`.
+* **Entrada/salida aislada:** puertos de estado y de datos, *polling* y *handshake*, colas circulares FIFO en RAM y el área de datos del BIOS (BDA).
+* **Memoria de video:** VRAM en modo texto, celdas `[ASCII, Color]`, desplazamiento vertical y acceso por `/dev/fb0`, `/dev/vcsa` y `0xB8000`.
+* **Jerarquía de memoria:** líneas de caché de 64 bytes, localidad espacial y temporal, desenrollado de bucles (ILP), paginación por demanda y swap.
+* **Comunicación entre procesos:** *named pipes* frente a memoria compartida POSIX con semáforos y procesamiento por lotes.
+* **Paralelismo:** afinidad de CPU y fijación de hilos a núcleos lógicos.
+* **Computación cuántica:** superposición, entrelazamiento, Esfera de Bloch y circuitos en Qiskit.
 
 ---
 
-## 3. Índice General de Prácticas y Laboratorios
+## 3. Índice de Prácticas y Laboratorios
 
-El repositorio se encuentra estructurado en carpetas independientes para cada módulo de laboratorio o práctica asignada:
+Cada práctica tiene su propia carpeta. Van de la más reciente a la más antigua, con las issues que la documentan.
 
-| Directorio | Tarea / Módulo | Descripción Técnica | Lenguajes / Herramientas | Estado |
-| :--- | :--- | :--- | :--- | :---: |
-| [`LaboratorioProgramacionCuantica/`](LaboratorioProgramacionCuantica/) | **Lab: Programación Cuántica Qiskit** (Issue #36) | Estado de Bell \|Φ⁺⟩, rotaciones en Esfera de Bloch, Algoritmo de Deutsch (ventaja cuántica), Teletransportación Cuántica (Bennett 1993), arquitectura criogénica Full-Stack. | Python 3.14, Qiskit 2.6.2, Aer | **Done** |
-| [`LaboratorioTecladoMonitorBuses/`](LaboratorioTecladoMonitorBuses/) | **Lab: E/S, BDA y VRAM** (Issue #35) | Inyección en cola TTY, interrupción BIOS `INT 16h`, BDA en RAM (`0x0040:0x001A`), lectura por puerto `0x60/0x64`, y memoria VRAM (`/dev/fb0`, `/dev/vcsa`, `0xB8000`). | ANSI C99, ASM inline, POSIX | **Done** |
-| [`LaboratorioPuertosColaVRAM/`](LaboratorioPuertosColaVRAM/) | **Lab: Buses, FIFO y VRAM 4x4** (Issue #34) | Controlador de teclado por puertos aislados (`0x01/0x02`), cola circular FIFO en RAM (`0x70..0x7A`), VRAM con Latch CRT y terminal con borrado Backspace. | ANSI C99, GCC, Simulación Bus | **Done** |
-| [`PracticaOptimizacionBusesIPC/`](PracticaOptimizacionBusesIPC/) | **Práctica: Buses IPC y Memoria** (Issue #33) | Benchmark de 10,000,000 paquetes: Pipes FIFO (20M syscalls) vs Memoria Compartida POSIX Zero-Copy + Semáforos + Batching (40k señales). | C99, POSIX shm, Pthreads | **Done** |
-| [`PracticaControlAfinidadCPU/`](PracticaControlAfinidadCPU/) | **Práctica: Afinidad de CPU** (Issue #32) | Control de afinidad y *thread pinning* con `sched_setaffinity()` y `pthread_setaffinity_np()`, estrés de contención multi-core. | C / C++17, Pthreads | **Done** |
-| [`PracticaMemoriaRamSwap/`](PracticaMemoriaRamSwap/) | **Práctica: RAM y Swap en Linux** (Issue #31) | Asignación de bloques contiguos de memoria para agotar la RAM física y forzar la paginación a Swap en Linux. | C, Linux Memory Subsystem | **Done** |
-| [`PracticaConvolucion2DMemoria/`](PracticaConvolucion2DMemoria/) | **Práctica: Convolución 2D Caché** (Issue #30) | Benchmark de convolución matricial 2D comparando acceso ingenuo por columnas vs acceso contiguo por filas alineado a líneas de caché. | C++17, Cache Locality | **Done** |
-| [`LaboratorioOptimizacionMemoria/`](LaboratorioOptimizacionMemoria/) | **Lab: Jerarquía de Memoria e ILP** (Issue #29) | Optimización de bucles con desenrollado (*Loop Unrolling*), uso de registros de CPU y localidad temporal/espacial. | ANSI C99, GCC O0-O3 | **Done** |
-| [`PracticaDiagnosticoMemoriaCPU/`](PracticaDiagnosticoMemoriaCPU/) | **Práctica: Diagnóstico de Sistema** (Issue #28) | Diagnóstico e inspección de métricas de CPU y memoria en Linux (`lscpu`, `/proc/cpuinfo`, `/proc/meminfo`, `free`, `vmstat`). | Bash, Linux CLI | **Done** |
-| [`InvestigacionVisualBasic/`](InvestigacionVisualBasic/) | **Investigación: Simulador VBA** (Issues #26, #27) | Diseño arquitectónico y modelo de simulación de computadora Von Neumann en Excel VBA. | Excel VBA, Macro Architecture | **Done** |
-| [`PracticaGestionMemoria/`](PracticaGestionMemoria/) | **Práctica: Jerarquía de Memoria** (Issue #20) | Lectura de niveles de memoria y transferencia de datos por bloques de tamaño variable. | C++14, Memory Hierarchy | **Done** |
-| [`PracticaArregloRam/`](PracticaArregloRam/) | **Práctica: Suma de Arreglos en RAM** (Issues #18, #19) | Implementación de suma de arreglos residentes en memoria RAM en C nativo e Inline Assembly x86. | C, Inline Assembly (x86) | **Done** |
-| [`PracticaAnsi/`](PracticaAnsi/) | **Práctica: Aritmética y Banderas** (Issues #6, #8, #9, #10..#14) | Operaciones aritméticas binarias, bitfields y detección de banderas del procesador (Carry, Overflow, Zero) en ASM y ANSI C. | ANSI C, ASM x86 | **Done** |
-| [`ComandosDiagnosticosLinux/`](ComandosDiagnosticosLinux/) | **Práctica: Diagnóstico de Hardware** (Issues #23, #24, #25) | Inspección de procesadores, buses PCI/USB y dispositivos de almacenamiento con herramientas nativas de Linux. | Bash, `lspci`, `lsusb`, `lshw` | **Done** |
-| [`PracticaBinariosScripts/`](PracticaBinariosScripts/) | **Práctica: Entorno Linux** (Issues #4, #5) | Instalación, configuración y scripts base del entorno de trabajo en máquina virtual Ubuntu. | Ubuntu Linux, Shell scripting | **Done** |
+| Carpeta | Contenido | Herramientas | Issues |
+| :--- | :--- | :--- | :--- |
+| [`LaboratorioProgramacionCuantica/`](LaboratorioProgramacionCuantica/) | Estado de Bell, rotaciones en la Esfera de Bloch, algoritmo de Deutsch y teletransportación cuántica. | Python, Qiskit 2.6.2, Aer 0.18.2 | [#36](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/36) |
+| [`LaboratorioTecladoMonitorBuses/`](LaboratorioTecladoMonitorBuses/) | Inyección en la cola del teclado, lectura por varios métodos (`scanf`, puertos `0x60/0x64`, BDA, `INT 16h`) y escritura en la memoria de video. | C, ASM en línea, Linux | [#35](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/35) |
+| [`LaboratorioPuertosColaVRAM/`](LaboratorioPuertosColaVRAM/) | Simulación de un teclado por puertos aislados, cola circular FIFO en RAM, pantalla VRAM de 4×4 y terminal integradora con Backspace. | C99 | [#34](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/34) |
+| [`PracticaOptimizacionBusesIPC/`](PracticaOptimizacionBusesIPC/) | Productor-consumidor con 10 000 000 de paquetes: *named pipes* frente a memoria compartida POSIX. | C, POSIX shm, semáforos | [#33](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/33) |
+| [`PracticaControlAfinidadCPU/`](PracticaControlAfinidadCPU/) | Selección de núcleos y saturación controlada con un hilo fijado a cada uno, en Windows y Linux. | C, C++17, Pthreads, Win32 | [#32](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/32) |
+| [`PracticaMemoriaRamSwap/`](PracticaMemoriaRamSwap/) | Asignación continua de memoria hasta agotar la RAM y activar el swap. | C, Python, `free`, `vmstat` | [#31](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/31) |
+| [`PracticaConvolucion2DMemoria/`](PracticaConvolucion2DMemoria/) | Filtro Sobel sobre una imagen de 2048×2048 en cuatro fases de optimización. | C++17 | [#30](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/30) |
+| [`LaboratorioOptimizacionMemoria/`](LaboratorioOptimizacionMemoria/) | Multiplicación de matrices de 1024×1024: localidad, registros y desenrollado de bucles. | C, GCC `-O1` | [#29](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/29) |
+| [`PracticaDiagnosticoMemoriaCPU/`](PracticaDiagnosticoMemoriaCPU/) | Métricas de memoria y CPU en Ubuntu. | `/proc/meminfo`, `free`, `lscpu`, `dmidecode` | [#28](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/28) |
+| [`InvestigacionVisualBasic/`](InvestigacionVisualBasic/) | Historia y arquitectura de Visual Basic, y cómo simular un computador en Excel con VBA. | Excel, VBA | [#26](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/26) |
+| [`PracticaGestionMemoria/`](PracticaGestionMemoria/) | Lectura de 1000 enteros desde memoria secundaria y transferencia de un bloque de 100 entre arreglos. | C++ | [#20](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/20) |
+| [`PracticaArregloRam/`](PracticaArregloRam/) | Suma de un arreglo en RAM, en C nativo y en ensamblador. | C, ASM x86 | [#18](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/18), [#19](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/19) |
+| [`PracticaAnsi/`](PracticaAnsi/) | Suma con detección de desbordamiento, uniones con campos de bits, bucles en ensamblador y banderas ZF, CF y OF. | C, C++, ASM x86 | [#6](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/6), [#8](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/8), [#9](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/9), [#10](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/10), [#11](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/11), [#12](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/12), [#14](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/14) |
+| [`ComandosDiagnosticosLinux/`](ComandosDiagnosticosLinux/) | Inventario de procesador, buses, almacenamiento y memoria de la máquina virtual. | `lscpu`, `lspci`, `lsblk`, `lsmem`, `lshw` | [#23](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/23), [#24](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/24), [#25](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/25) |
+| [`PracticaBinariosScripts/`](PracticaBinariosScripts/) | Práctica resuelta de sistemas numéricos, con un programa de desbordamiento y un analizador de enteros. | C, Python | [#21](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/21) |
 
----
-
-## 4. Módulos Recientes Destacados
-
-### 4.1 Laboratorio de Programación Cuántica con Qiskit (`LaboratorioProgramacionCuantica`)
-* **4 Prácticas Fundamentales** sobre circuitos cuánticos simulados con Qiskit 2.6.2 y Aer Simulator (C++ optimizado).
-* **Estado de Bell |Φ⁺⟩ (`lab1_hola_mundo.py`):** Creación de par de cúbits máximamente entrelazados (Hadamard + CNOT). Correlación perfecta: 50.72% |00⟩, 49.28% |11⟩, 0% estados cruzados.
-* **Rotaciones Esfera de Bloch (`lab2_rotaciones_bloch.py`):** Verificación experimental de P(|0⟩) = cos²(θ/2) en 4 posiciones cardinales (Polo Norte, 45°, Ecuador, Polo Sur) con 10,000 disparos por ángulo.
-* **Algoritmo de Deutsch (`lab3_algoritmo_deutsch.py`):** Primera demostración de ventaja cuántica (1985): clasificación constante/balanceada en **1 query** vs 2 clásicas mediante Phase Kickback.
-* **Teletransportación Cuántica (`lab4_teletransportacion.py`):** Protocolo de Bennett et al. (1993) con verificación estadística: P(|0⟩)=74.98% vs 75.00% teórico — transferencia fiel del estado cuántico.
-* **Arquitectura Full-Stack:** Estudio de las 4 capas (Software 300K → Electrónica RF → Criogenia → QPU a 15 mK con cúbits Transmon).
-
-### 4.2 Laboratorio de Entradas, Salidas por Puertos, BDA y VRAM (`LaboratorioTecladoMonitorBuses`)
-* **Manual Técnico de 11 Páginas:** Modela el subsistema de entrada/salida y video del PC clásico x86.
-* **Escritor BDA (`prog1_escribir_cola.c`):** Inserta pulsaciones mediante inyección TTY (`ioctl(TIOCSTI)`), servicio de interrupción BIOS `INT 16h (AH = 05h)` con detección de desbordamiento, y escritura directa a memoria RAM en el segmento BDA (`0x0040:0x001A`).
-* **Lector Multi-Método (`prog2_leer_teclado.c`):** Demuestra lectura en niveles de abstracción crecientes: `scanf()`, `getc()`, lectura directa por puerto aislado `0x60` con handshake en el puerto `0x64`, lectura directa de BDA en RAM y llamada BIOS `INT 16h (AH = 00h)` extrayendo `AL=ASCII` y `AH=Scan-code`.
-* **Monitor VRAM en Linux (`escribir_monitor_linux.c`):** Manipulación de Framebuffer `/dev/fb0` (píxeles RGB), consola virtual `/dev/vcsa`, memoria física en `0xB8000` con ensamblador embebido `movb %0, (%1)`, y proyección CRT didáctica con colores ANSI reales.
-
-### 4.3 Laboratorio de Puertos, Cola Circular y Monitor VRAM 4x4 (`LaboratorioPuertosColaVRAM`)
-* **Simulación Von Neumann:** Implementa buses externos independientes (Address, Data, Control) y aduanas MAR/MDR.
-* **Handshake Automático de Hardware:** La lectura del puerto de datos `0x02` limpia de inmediato el bit 0 del registro de estado en el puerto `0x01`.
-* **Buffer Circular en Memoria RAM (`0x70..0x7A`):** Gestión rigurosa de 8 celdas en RAM con punteros `KB_HEAD` (`0x78`), `KB_TAIL` (`0x79`) y `KB_COUNT` (`0x7A`), asegurando aritmética circular modular y rechazo por *Buffer Overflow*.
-* **Controlador VRAM y Reto Integrador:** Pantalla de 4x4 caracteres (`0xF0..0xFF`) con Latch de refresco para evitar parpadeos visuales (*tearing*), desplazamiento vertical hacia arriba (*Scroll Up*) y terminal con borrado interactivo mediante tecla **Backspace** (`0x08` / `0x7F`).
-
-### 4.4 Práctica de Optimización de Buses e IPC en Linux (`PracticaOptimizacionBusesIPC`)
-* **Carga de Estrés:** Transmisión masiva de 10,000,000 paquetes de 64 bytes (640 MB de carga útil neta).
-* **Comparativa Arquitectónica:**
-  * *No Optimizado (Named Pipes):* 20,000,000 cambios de contexto Ring 3 $\leftrightarrow$ Ring 0 mediante `write()` y `read()` individuales, sufriendo el cuello de botella del kernel y doble copia en memoria.
-  * *Optimizado (POSIX Shared Memory):* Transferencia **Zero-Copy** en memoria física compartida (`mmap`), sincronización con semáforos POSIX y procesamiento por lotes (*Batching* de 500 paquetes), reduciendo las llamadas al sistema en un **99.8%** y multiplicando el rendimiento por más de 10 veces.
+Las issues [#4](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/4), [#5](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/5) y [#22](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/22) corresponden a la preparación del entorno Ubuntu y del repositorio, y no tienen carpeta propia.
 
 ---
 
-## 5. Organización del Trabajo — Tablero Kanban
+## 4. Resultados Destacados
 
-El seguimiento pedagógico y técnico de todas las actividades se gestiona a través del tablero oficial de **GitHub Projects (Proyecto #5)**:
+Los tiempos son los registrados en el informe de cada práctica y dependen del equipo donde se midieron.
 
-👉 **[Acceder al Tablero Kanban del Proyecto](https://github.com/users/Duranishhh/projects/5)**
+### Rendimiento
 
-### Ciclo de Estados de las Tarjetas:
-* **Backlog:** Tareas y requerimientos propuestos pendientes de inicio.
-* **In Progress:** Tareas en fase activa de desarrollo, codificación y pruebas.
-* **Done:** Prácticas terminadas con código compilado, validación de salida, capturas de evidencia, reporte técnico en `README.md` y commit sincronizado en `main`.
+| Práctica | Versión base | Mejor versión | Aceleración |
+| :--- | :--- | :--- | :---: |
+| [Optimización de IPC](PracticaOptimizacionBusesIPC/) | *Named pipes*: 11.2461 s, 20 000 000 de llamadas al sistema | Memoria compartida por lotes: 0.2644 s, 40 000 llamadas | **42.53×** |
+| [Convolución 2D](PracticaConvolucion2DMemoria/) | Recorrido por columnas: 0.1139 s | Desenrollado 4× e ILP: 0.0105 s | **10.80×** |
+| [Multiplicación de matrices](LaboratorioOptimizacionMemoria/) | Orden `i-j-k`: 2.4100 s | Localidad espacial `i-k-j`: 0.2819 s | **8.55×** |
 
-### Regla de Posicionamiento Descendente:
-Para garantizar una navegación ágil y cronológica, las tarjetas de la columna **Done** se posicionan con el número de tarea más reciente en el **tope superior (posición #1)**, descendiendo progresivamente hacia las primeras tareas del semestre:
-$$\text{Issue \#36} \to \text{Issue \#35} \to \text{Issue \#34} \to \text{Issue \#33} \to \dots \to \text{Issue \#4}$$
+* En los dos ejercicios de caché, recorrer la memoria por filas aportó la mayor parte de la mejora.
+* Desenrollar bucles no siempre ayuda: fue la mejor fase en la convolución, pero en la multiplicación de matrices (5.38×) quedó por debajo de la localidad espacial.
+
+### Computación cuántica
+
+Simulaciones en [`LaboratorioProgramacionCuantica/`](LaboratorioProgramacionCuantica/), con 10 000 mediciones por circuito (1 000 en el algoritmo de Deutsch):
+
+| Experimento | Resultado |
+| :--- | :--- |
+| **Estado de Bell** | 50.72 % en `00` y 49.28 % en `11`, sin estados cruzados. |
+| **Esfera de Bloch** | Comprobación de P(0) = cos²(θ/2) en cuatro ángulos. |
+| **Algoritmo de Deutsch** | Distingue funciones constantes de balanceadas con una consulta, frente a las dos del caso clásico. |
+| **Teletransportación** | P(0) = 74.98 %, frente al 75.00 % teórico. |
+
+### Entrada/salida y video
+
+* **[Puertos, cola y VRAM](LaboratorioPuertosColaVRAM/):** leer el puerto de datos `0x02` limpia el bit de estado del puerto `0x01`. La cola de 8 bytes y sus punteros viven en la RAM simulada (`0x70` a `0x7A`) y la pantalla ocupa `0xF0` a `0xFF`.
+* **[Teclado y monitor](LaboratorioTecladoMonitorBuses/):** recorre los niveles de abstracción desde `scanf()` hasta el puerto `0x60`, y escribe en pantalla por *framebuffer*, consola virtual y memoria física.
 
 ---
 
-## 6. Convenciones Oficiales y Formato de Tareas
+## 5. Organización del Trabajo: Tablero Kanban
 
-Cada issue creada en el repositorio cumple de forma obligatoria con la plantilla estándar oficial [`TaskTemplate.md`](TaskTemplate.md):
+Las actividades se gestionaron en **[GitHub Projects, Proyecto #5](https://github.com/users/Duranishhh/projects/5)**. Cada tarjeta es una issue de este repositorio, con su descripción, objetivo, fecha y evidencias.
+
+| Columna | Significado | Tarjetas |
+| :--- | :--- | :---: |
+| **Backlog** | Tareas pendientes de inicio. | 0 |
+| **In progress** | Tareas en desarrollo y pruebas. | 0 |
+| **Done** | Tareas terminadas, con código o informe en `main`. | 28 |
+
+Las tarjetas de **Done** están ordenadas de la más reciente (#36) a la más antigua (#4).
+
+### Formato de las tareas
+
+Las issues se redactaron en inglés, con un título que empieza por un verbo en infinitivo y esta estructura general:
 
 ```markdown
 ## Title
-<!-- Infinitive verb + short, clear phrase (3rd person) in English -->
+[Infinitive verb + short, clear phrase]
 
 ## Description
-**Assigned by:** Paulo César Loayza Carrasco  
-**What to do:** [Detailed step-by-step technical implementation]  
-**Objective:** [Academic purpose and architectural insights]  
+**Assigned by:** Paulo César Loayza Carrasco
+**What to do:** [Technical steps]
+**Objective:** [Academic purpose]
 
 ## Responsible
 Leonardo Durán Cuenca
@@ -151,52 +146,64 @@ Leonardo Durán Cuenca
 YYYY-MM-DD
 
 ## Link
-https://github.com/Duranishhh/Arquitectura-Computadoras/tree/main/[nombre carpeta]
+https://github.com/Duranishhh/Arquitectura-Computadoras/tree/main/[folder]
 
 ## Attachments
-<p align="center">
-  <img src="https://github.com/Duranishhh/Arquitectura-Computadoras/raw/main/[nombre carpeta]/imgs/[imagen].png" alt="Diagrama" width="850">
-</p>
+[Assignment images]
 
 ## Program Output
-<p align="center">
-  <img src="https://github.com/Duranishhh/Arquitectura-Computadoras/raw/main/[nombre carpeta]/imgs/[captura].png" alt="Terminal" width="850">
-</p>
+[Terminal screenshots]
 ```
-
-### Reglas Críticas del Proyecto:
-1. **Idioma Estricto:** Todo el contenido de issues y tarjetas en GitHub se redacta en **inglés**.
-2. **Formato Obligatorio del Campo `Link`:** Siempre apunta directamente a la carpeta de la práctica en la rama `main`:
-   ```text
-   https://github.com/Duranishhh/Arquitectura-Computadoras/tree/main/[nombre carpeta]
-   ```
-3. **Enlaces de Imágenes (`/raw/main/`):** Todas las imágenes incrustadas en GitHub Issues emplean exclusivamente la URL directa `/raw/main/` (**nunca `/blob/main/`**), asegurando la renderización inmediata sin páginas HTML intermedias.
-4. **Metadatos Fijos:**
-   * **Assigned by:** `Paulo César Loayza Carrasco`
-   * **Responsible:** `Leonardo Durán Cuenca`
-   * **Assignee:** `Duranishhh`
-   * **Priority:** `P1`
-   * **Status:** `Done`
 
 ---
 
-## 7. Instrucciones de Compilación y Ejecución Global
+## 6. Compilación y Ejecución
 
-Los programas del repositorio están desarrollados bajo los estándares **ANSI C (C89/C99)** y **C++ (C++14/C++17)**, compatibles con compiladores GCC/Clang tanto en entornos **Linux** como en **Windows (MSYS2 UCRT64 / MinGW)**.
-
-### Compilación General con GCC:
 ```bash
-# Compilación con advertencias estrictas recomendada en la materia:
-gcc -std=c99 -Wall -Wextra -pedantic archivo.c -o ejecutable
+git clone https://github.com/Duranishhh/Arquitectura-Computadoras.git
+cd Arquitectura-Computadoras
+```
 
-# Para programas que emplean memoria compartida o hilos POSIX en Linux:
-gcc -O3 -Wall -Wextra -pedantic archivo.c -o ejecutable -lrt -lpthread
+Los comandos siguientes se ejecutan dentro de la carpeta de cada práctica. Las que tienen `README.md` explican allí sus opciones y la salida esperada.
 
-# Para módulos en C++:
-g++ -std=c++17 -Wall -Wextra -pedantic archivo.cpp -o ejecutable -lpthread
+### C y C++
+
+Se necesita GCC en Linux o en Windows con MSYS2 UCRT64. El ensamblador en línea es para x86-64.
+
+```bash
+# Programas en C
+gcc -std=c99 -Wall -Wextra -pedantic archivo.c -o programa
+
+# Programas en C++
+g++ -std=c++17 -Wall -Wextra -pedantic archivo.cpp -o programa
+```
+
+Algunas prácticas usan opciones propias:
+
+| Práctica | Comando | Sistema |
+| :--- | :--- | :--- |
+| `LaboratorioOptimizacionMemoria` | `gcc -Wall -Wextra -O1 benchmark_arquitectura.c -o benchmark_arquitectura -lm` | Linux o Windows |
+| `PracticaConvolucion2DMemoria` | `g++ -O1 -std=c++17 -Wall -Wextra convolucion_benchmark.cpp -o convolucion_benchmark` | Linux o Windows |
+| `PracticaControlAfinidadCPU` | `gcc -O2 control_afinidad.c -o control_afinidad -lpthread` | Linux o Windows |
+| `LaboratorioTecladoMonitorBuses` | `gcc -Wall -Wextra -pedantic prog1_escribir_cola.c -o prog1` | Linux recomendado |
+| `PracticaOptimizacionBusesIPC` | `bash run_ipc_benchmark.sh` (compila y ejecuta las dos versiones) | Solo Linux |
+| `PracticaMemoriaRamSwap` | `gcc -O2 saturacion_swap.c -o saturacion_swap` | Pensado para Linux |
+
+Los dos *benchmarks* de caché usan `-O1` para que el compilador no reordene ni vectorice los bucles que se quieren comparar.
+
+> **Precaución:** `saturacion_swap` agota la memoria del equipo a propósito. Conviene ejecutarlo en una máquina virtual y con el trabajo guardado.
+
+### Python
+
+```bash
+# Sistemas numéricos: solo biblioteca estándar
+python3 analizar_numero.py 45 -60
+
+# Laboratorio cuántico
+pip install qiskit==2.6.2 qiskit-aer==0.18.2
+python3 lab1_hola_mundo.py
 ```
 
 ---
 
-*Repositorio académico administrado por Leonardo Durán Cuenca — 2026*  
-*Docente Revisor: Ing. Paulo César Loayza Carrasco — Universidad Católica Boliviana "San Pablo"*
+*Leonardo Durán Cuenca, 2026. Docente: Ing. Paulo César Loayza Carrasco. Universidad Católica Boliviana "San Pablo".*
