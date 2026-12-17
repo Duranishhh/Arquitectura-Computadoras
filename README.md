@@ -79,6 +79,18 @@ Cada práctica tiene su propia carpeta. Van de la más reciente a la más antigu
 
 Las issues [#4](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/4), [#5](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/5) y [#22](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/22) corresponden a la preparación del entorno Ubuntu y del repositorio, y no tienen carpeta propia.
 
+### Parciales y Examen Final
+
+Las evaluaciones consistieron en construir un simulador de CPU de 8 bits en Excel y VBA, que se desarrolló en sus propios repositorios:
+
+| Evaluación | Repositorio | Tablero |
+| :--- | :--- | :--- |
+| **Primer Parcial** | [von-neumann-simulador-cpu-8bits-excel-vba](https://github.com/Duranishhh/von-neumann-simulador-cpu-8bits-excel-vba) | [#6](https://github.com/users/Duranishhh/projects/6) |
+| **Segundo Parcial** | [von-neumann-cpu-8bits-final, versión v2.2.0](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/tree/v2.2.0) | [#7](https://github.com/users/Duranishhh/projects/7) |
+| **Examen Final** | [von-neumann-cpu-8bits-final](https://github.com/Duranishhh/von-neumann-cpu-8bits-final) · [portal web](https://duranishhh.github.io/von-neumann-cpu-8bits-final/) | [#9](https://github.com/users/Duranishhh/projects/9) |
+
+El segundo parcial y el final se hicieron en equipo con [@Luugallego17](https://github.com/Luugallego17) y [@belenmejia07](https://github.com/belenmejia07). El diseño inicial del primer parcial ([#27](https://github.com/Duranishhh/Arquitectura-Computadoras/issues/27)) se conserva aquí, en [`PrimerParcialSimulacionMemoria/`](PrimerParcialSimulacionMemoria/).
+
 ---
 
 ## 4. Resultados Destacados
