@@ -218,4 +218,4 @@ python3 lab1_hola_mundo.py
 
 ---
 
-*Leonardo Durán Cuenca, 2026. Docente: Ing. Paulo César Loayza Carrasco. Universidad Católica Boliviana "San Pablo".*
+*Leonardo Durán Cuenca, 2026. Docente: Ing. Paulo César Loayza Carrasco. Universidad Católica Boliviana "San Pablo", Sede Santa Cruz.*
